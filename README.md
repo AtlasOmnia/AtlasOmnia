@@ -46,6 +46,7 @@ Inspect before you install: swap `install` for `inspect`.
 | [**Workbench**](https://github.com/AtlasOmnia/workbench) | Open and edit Word, Excel, PowerPoint, OneNote, and Outlook in a Hermes Desktop tab, with your agent working alongside you. Every edit asks approval and can be undone. | [Marketplace](https://hermes-agent.nousresearch.com/marketplace/hermes-office-desktop) · [Docs](https://github.com/AtlasOmnia/workbench#readme) |
 | [**Sidecar**](https://github.com/AtlasOmnia/sidecar) | Your Hermes agent in the sidebar of native desktop Excel, Word, and PowerPoint. | Marketplace: [Excel](https://hermes-agent.nousresearch.com/marketplace/atlas-sidecar-excel) · [Word](https://hermes-agent.nousresearch.com/marketplace/atlas-sidecar-word) · [PowerPoint](https://hermes-agent.nousresearch.com/marketplace/atlas-sidecar-powerpoint) |
 | [**Sidecar for LibreOffice**](https://github.com/AtlasOmnia/sidecar-libreoffice) | Hermes reads and edits the Calc, Writer, and Impress documents you already have open, with an optional chat panel in the LibreOffice sidebar. macOS and Windows. | [Install guide](https://github.com/AtlasOmnia/sidecar-libreoffice#install) |
+| [**Sidecar for Chrome**](https://github.com/AtlasOmnia/sidecar-chrome) | Hermes works in your own signed-in Chrome, with side-panel chat, action approvals, per-site grants, and scheduled jobs. macOS and Windows. | [Setup guide](https://github.com/AtlasOmnia/sidecar-chrome#install-on-macos-and-windows) |
 
 Looking for paid products? See [hermesagenttools.com](https://hermesagenttools.com/).
 
