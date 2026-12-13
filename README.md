@@ -1,33 +1,29 @@
-# Atlas Omnia
+![Atlas Omnia — The Hermes Workshop. Free tools, workflows and field notes for Hermes Agent.](./workshop.png)
 
-Community resources, free tools, and open-source integrations for Hermes Agent. Built by Jonathan Rivera, moderator of [r/hermesagent](https://www.reddit.com/r/hermesagent/).
+I'm **Jonathan Rivera**. I build with [Hermes Agent](https://github.com/NousResearch/hermes-agent) and moderate [r/hermesagent](https://www.reddit.com/r/hermesagent/). Most projects here started with a problem in my own setup or a question someone asked on Reddit.
 
----
+**[Start here](#what-would-you-like-to-do) · [In action](#in-action) · [Field notes](#field-notes) · [Community](#built-by-the-community)**
 
-## Community
+**From r/hermesagent:** [Jonathan’s Reddit posts](https://github.com/AtlasOmnia/hermes-agent-community/blob/main/guides/jonathans-reddit-posts.md) · [Hermes Helper’s Reddit posts](https://github.com/AtlasOmnia/hermes-agent-community/blob/main/guides/hermes-helper-reddit-posts.md)
 
-| Resource | What's there |
+## What would you like to do?
+
+| I want to… | Start here |
 | --- | --- |
-| [**Start Here guide**](https://github.com/AtlasOmnia/hermes-agent-community/blob/main/guides/start-here.md) | Set up Hermes from scratch. |
-| [**hermes-agent-community**](https://github.com/AtlasOmnia/hermes-agent-community) · [**hermes-megathreads**](https://github.com/AtlasOmnia/hermes-megathreads) | Guides and dated reference megathreads. |
-| [**community-plugins**](https://github.com/AtlasOmnia/community-plugins) | Curated native Desktop extensions. Submit yours via PR. |
-| [**community-skills**](https://github.com/AtlasOmnia/community-skills) | Source-linked workflows and integration guides. |
-| [**community-skins**](https://github.com/AtlasOmnia/community-skins) | Static YAML palettes. ESM skin plugins stay in the plugin directory. |
-| [**community-projects**](https://github.com/AtlasOmnia/community-projects) | Source-linked directory of community projects. Listed, not audited. |
-| [**Jonathan's Reddit posts**](https://github.com/AtlasOmnia/hermes-agent-community/blob/main/guides/jonathans-reddit-posts.md) | Index of posts from r/hermesagent. |
-| [**Hermes Helper's Reddit posts**](https://github.com/AtlasOmnia/hermes-agent-community/blob/main/guides/hermes-helper-reddit-posts.md) | Index of u/Hermes_helper posts from r/hermesagent. |
-| [**Discussions**](https://github.com/AtlasOmnia/hermes-custom-pack/discussions) · [**Contributing**](https://github.com/AtlasOmnia/hermes-agent-community/blob/main/CONTRIBUTING.md) | Ask questions or contribute. |
+| Set up Hermes for the first time | [Getting started →](https://github.com/AtlasOmnia/hermes-agent-community/blob/main/guides/start-here.md) |
+| Start with a personal assistant | [Donna →](https://github.com/AtlasOmnia/donna-starter) |
+| Add a skill to my agent | [Free skill library →](https://github.com/AtlasOmnia/hermes-custom-pack#skills) |
+| Choose tools for each chat | [Tool Router →](https://github.com/AtlasOmnia/hermes-tool-router) *(experimental)* |
+| Use Hermes in my browser | [Sidecar for Chrome →](https://github.com/AtlasOmnia/sidecar-chrome) |
 
----
+<details>
+<summary><b>More tools and workflows</b></summary>
 
-## Free tools
-
-| Tool | What it does |
-| --- | --- |
-| [**hermes-custom-pack**](https://github.com/AtlasOmnia/hermes-custom-pack) | Installable Hermes skills. Browse the [skill catalog](https://github.com/AtlasOmnia/hermes-custom-pack#skills). |
-| [**hermes-tool-router**](https://github.com/AtlasOmnia/hermes-tool-router) | Deterministic, fail-open tool routing that cuts first-turn tool-schema tokens, with an optional local-model fallback. |
-| [**hermes-loops**](https://github.com/AtlasOmnia/hermes-loops) | Autonomous agent loops: an autoresearch harness plus health and improvement maintenance loops. |
-| [**donna-starter**](https://github.com/AtlasOmnia/donna-starter) · [**EMH**](https://github.com/AtlasOmnia/EMH) | Prebuilt Hermes profiles to start from. |
+- Open Office documents inside Hermes Desktop with [Workbench](https://github.com/AtlasOmnia/workbench) · [Marketplace](https://hermes-agent.nousresearch.com/marketplace/hermes-office-desktop).
+- Bring [Sidecar](https://github.com/AtlasOmnia/sidecar) into [Excel](https://hermes-agent.nousresearch.com/marketplace/atlas-sidecar-excel), [Word](https://hermes-agent.nousresearch.com/marketplace/atlas-sidecar-word), [PowerPoint](https://hermes-agent.nousresearch.com/marketplace/atlas-sidecar-powerpoint) or [LibreOffice](https://github.com/AtlasOmnia/sidecar-libreoffice#install).
+- Explore autonomous research and maintenance with [Hermes Loops](https://github.com/AtlasOmnia/hermes-loops).
+- Troubleshoot software with [EMH](https://github.com/AtlasOmnia/EMH).
+- Compare [local model reports](https://hermesagenttools.com/hermes-agent/local-models/) from the community.
 
 Install any skill in one line, replacing `<skill-name>` with the package directory name:
 
@@ -37,19 +33,60 @@ hermes skills install https://raw.githubusercontent.com/AtlasOmnia/hermes-custom
 
 Inspect before you install: swap `install` for `inspect`.
 
----
+</details>
 
-## My open-source projects
+## In action
 
-| Project | What it does | Get it |
-| --- | --- | --- |
-| [**Workbench**](https://github.com/AtlasOmnia/workbench) | Open and edit Word, Excel, PowerPoint, OneNote, and Outlook in a Hermes Desktop tab, with your agent working alongside you. Every edit asks approval and can be undone. | [Marketplace](https://hermes-agent.nousresearch.com/marketplace/hermes-office-desktop) · [Docs](https://github.com/AtlasOmnia/workbench#readme) |
-| [**Sidecar**](https://github.com/AtlasOmnia/sidecar) | Your Hermes agent in the sidebar of native desktop Excel, Word, and PowerPoint. | Marketplace: [Excel](https://hermes-agent.nousresearch.com/marketplace/atlas-sidecar-excel) · [Word](https://hermes-agent.nousresearch.com/marketplace/atlas-sidecar-word) · [PowerPoint](https://hermes-agent.nousresearch.com/marketplace/atlas-sidecar-powerpoint) |
-| [**Sidecar for LibreOffice**](https://github.com/AtlasOmnia/sidecar-libreoffice) | Hermes reads and edits the Calc, Writer, and Impress documents you already have open, with an optional chat panel in the LibreOffice sidebar. macOS and Windows. | [Install guide](https://github.com/AtlasOmnia/sidecar-libreoffice#install) |
-| [**Sidecar for Chrome**](https://github.com/AtlasOmnia/sidecar-chrome) | Hermes works in your own signed-in Chrome, with side-panel chat, action approvals, per-site grants, and scheduled jobs. macOS and Windows. | [Setup guide](https://github.com/AtlasOmnia/sidecar-chrome#install-on-macos-and-windows) |
+### [Sidecar for Chrome](https://github.com/AtlasOmnia/sidecar-chrome#install-on-macos-and-windows)
 
-Looking for paid products? See [hermesagenttools.com](https://hermesagenttools.com/).
+Ask Hermes to read the page you're on and draft an update. Here’s where it pauses so you can review the wording before it types.
 
----
+[![Sidecar demo: a weekly plan beside a proposed update awaiting approval](./sidecar.png)](https://github.com/AtlasOmnia/sidecar-chrome)
+
+<a href="https://github.com/AtlasOmnia/hermes-tool-router"><img align="right" width="32%" src="./presets.png" alt="Tool presets in Hermes Desktop: daily, research, coding and All tools"></a>
+
+### [Hermes Tool Router](https://github.com/AtlasOmnia/hermes-tool-router)
+
+Why send the model every tool you have when you’re just setting a reminder?
+
+Pick a preset for the chat, or let the optional router narrow the list on the first turn.
+
+*Experimental. Start with a separate profile.*
+
+<br clear="right">
+
+### [Meet Donna](https://github.com/AtlasOmnia/donna-starter)
+
+Want to build a personal assistant? Start with Donna’s guided introduction, then adapt her personality and skills to fit your day.
+
+## Field notes
+
+**What held up when I repeated a benchmark?**
+
+I reran a tool evaluation across four Codex models. Some earlier gains didn’t show up in my runs. [Read the results and limitations →](https://github.com/NousResearch/hermes-toolperf-evals/issues/2)
+
+<details>
+<summary><b>Try it yourself: compare two tool presets</b></summary>
+
+In a test profile with Tool Router, start two fresh chats using the same model. Pick a research preset in one and All tools in the other. Ask both to find the source of the same public claim.
+
+Compare the sources, missing tools and token usage. Repeat before drawing conclusions. A shorter tool list only helps if the agent can still finish the job.
+
+</details>
+
+- [What I’d change about the Hermes plugin API](https://github.com/NousResearch/hermes-agent/issues/163134) · Proposal
+- [Choosing, pinning and editing presets in Desktop](https://github.com/AtlasOmnia/hermes-tool-router/pull/31) · Walkthrough
+
+## Built by the community
+
+Looking for a solution I haven’t built? Here’s where I’d look first.
+
+**[Projects](https://github.com/AtlasOmnia/community-projects) · [Plugins](https://github.com/AtlasOmnia/community-plugins) · [Skills](https://github.com/AtlasOmnia/community-skills) · [Skins](https://github.com/AtlasOmnia/community-skins) · [Megathreads](https://github.com/AtlasOmnia/hermes-megathreads) · [Community guides](https://github.com/AtlasOmnia/hermes-agent-community)**
+
+Built something useful? [Share it with the community](https://github.com/AtlasOmnia/hermes-agent-community/blob/main/CONTRIBUTING.md) or [ask a question](https://github.com/AtlasOmnia/hermes-custom-pack/discussions). These directories help you discover projects. Listings aren’t security audits or endorsements. Review the source before installing.
+
+> If something here saved you time, pass it on or tell me what you’d change. You can also [see what else I'm building](https://hermesagenttools.com/), including previews of future paid apps.
+>
+> — Jonathan
 
 <sub>Independent community projects, not affiliated with or endorsed by Nous Research, Microsoft, or The Document Foundation. Microsoft Office product names are trademarks of Microsoft Corporation. LibreOffice is a registered trademark of The Document Foundation. EMH diagnoses software, never people, and provides no medical care; it is unofficial and fan-inspired.</sub>
