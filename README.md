@@ -59,6 +59,12 @@ Pick a preset for the chat, or let the optional router narrow the list on the fi
 
 Want to build a personal assistant? Start with Donna’s guided introduction, then adapt her personality and skills to fit your day.
 
+### [Ruby for Hermes](https://github.com/AtlasOmnia/ruby-for-hermes)
+
+Have a meeting tomorrow? Give Ruby a [Mission](https://github.com/AtlasOmnia/ruby-for-hermes/blob/main/docs/MISSIONS.md) to prepare a checklist from sources you choose. Review the draft on your own machine.
+
+*Beta. Ruby starts in practice mode with scheduled jobs paused and messages saved instead of sent.*
+
 ## Field notes
 
 **What held up when I repeated a benchmark?**
