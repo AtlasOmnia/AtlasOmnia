@@ -37,6 +37,12 @@ Inspect before you install: swap `install` for `inspect`.
 
 ## In action
 
+### [Ruby for Hermes](https://github.com/AtlasOmnia/ruby-for-hermes)
+
+Have a meeting tomorrow? Give Ruby a [Mission](https://github.com/AtlasOmnia/ruby-for-hermes/blob/main/docs/MISSIONS.md) to prepare a checklist from sources you choose. Review the draft on your own machine.
+
+*Beta. Ruby starts in practice mode with scheduled jobs paused and messages saved instead of sent.*
+
 ### [Sidecar for Chrome](https://github.com/AtlasOmnia/sidecar-chrome#install-on-macos-and-windows)
 
 Ask Hermes to read the page you're on and draft an update. Here’s where it pauses so you can review the wording before it types.
@@ -58,12 +64,6 @@ Pick a preset for the chat, or let the optional router narrow the list on the fi
 ### [Meet Donna](https://github.com/AtlasOmnia/donna-starter)
 
 Want to build a personal assistant? Start with Donna’s guided introduction, then adapt her personality and skills to fit your day.
-
-### [Ruby for Hermes](https://github.com/AtlasOmnia/ruby-for-hermes)
-
-Have a meeting tomorrow? Give Ruby a [Mission](https://github.com/AtlasOmnia/ruby-for-hermes/blob/main/docs/MISSIONS.md) to prepare a checklist from sources you choose. Review the draft on your own machine.
-
-*Beta. Ruby starts in practice mode with scheduled jobs paused and messages saved instead of sent.*
 
 ## Field notes
 
